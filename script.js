@@ -1,10 +1,10 @@
-let soma = 0;
-let historico = "";
+let num = Number(prompt("Insira um número: "));
+let ResFinal = "";
 
 for (let i = 1; i <= 10; i++) {
-    soma += i;
+    let calculo = num * i
 
-    historico += `somando ${i}: Total parcial = ${soma}\n`;
+    ResFinal += ${num} * ${i} = ${calculo}\n
 }
 
-alert(`${historico}\n`);
+alert(A tabuada do ${num} é: \n${ResFinal});
