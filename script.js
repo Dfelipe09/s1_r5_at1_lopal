@@ -1,12 +1,10 @@
-let num = Number(prompt("Insira um número: "));
-let ResFinal = "";
+let repeticoes;
 
-for (let i = 1; i <= 10; i++) {
-    let calculo = num * i;
+do {
+    repeticoes = Number(prompt("Insira uma das opções para continuar: [1] para Inserir produto, [2] para Listar produto ou [3] para Sair. "));
 
-   
-    ResFinal += `${num} * ${i} = ${calculo}\n`;
-}
+} while (isNaN(repeticoes) || repeticoes != 3);
 
-
-alert(`A tabuada do ${num} é: \n${ResFinal}`);
+if (repeticoes == 3) {
+    alert("Sistema encerrado");
+} 
